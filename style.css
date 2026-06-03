@@ -1,0 +1,44 @@
+* {
+    font-size: 1.2rem;
+}
+
+body {
+    background-color: #5695A8;
+}
+
+p {
+    color: white;
+}
+
+.style-p {
+    color: purple;
+}
+/*Selector de etiqueta*/
+h1 {
+    color: red;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+/*Selector de clase*/
+.titulo-secundario {
+    color: green;
+    text-decoration: underline;
+}
+.test {
+    font-family: cursive;
+}
+
+/*Selector de ID*/
+#parrafo-unico {
+    color: white;
+    background-color: black;
+}
+
+.caja-modelo {
+    width: 50%;
+    background-color: orange;
+    border: 5px solid black;
+    padding: 20px;
+    margin: 4px 10px 40px 10px;
+    border-radius: 20px;
+}
